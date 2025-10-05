@@ -1,0 +1,129 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-image: url("./assets/images/among-us-space-3840×2160.jpg");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  height: 100dvh;
+  font-weight: bold;
+  color: white;
+}
+
+/* for the 'STOPWATCH' text */
+.container > h1 {
+  font-family: "Courier New", Courier, monospace;
+  font-size: 70px;
+  font-weight: bold;
+  background: linear-gradient(
+    to right,
+    red,
+    orange,
+    yellow,
+    green,
+    blue,
+    indigo,
+    violet,
+    red,
+    yellow
+  );
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* styles for the hours, minutes, seconds and milliseconds display */
+
+.display {
+  font-size: 80px;
+  font-weight: bold;
+  font-family: "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande",
+    "Lucida Sans", Arial, sans-serif;
+  margin-bottom: 20px;
+  padding: 20px;
+  text-align: center;
+}
+
+/* styling for the buttons */
+
+.buttons {
+  display: flex;
+  gap: 30px;
+}
+
+button {
+  padding: 10px 20px;
+  font-size: 17px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+#start {
+  background-color: green;
+  color: white;
+}
+#start:hover {
+  background-color: #4d8b50;
+}
+
+#stop {
+  background-color: red;
+  color: white;
+}
+#stop:hover {
+  background-color: #f36359;
+}
+
+#lap {
+  background-color: blue;
+  color: white;
+}
+#lap:hover {
+  background-color: #349df3;
+}
+
+#reset {
+  background-color: rgb(245, 162, 9);
+  color: white;
+}
+#reset:hover {
+  background-color: #ecb25b;
+}
+
+/* styling for laps */
+
+#laps > li {
+  padding: 5px;
+  margin: 10px;
+  font-size: 30px;
+  font-family: "Courier New", monospace;
+  list-style: none;
+}
+
+/* for mobile responsiveness */
+
+@media (max-width: 500px) {
+  .container > h1 {
+    font-size: 45px;
+  }
+  .display {
+    font-size: 50px;
+  }
+  .buttons {
+    gap: 10px;
+  }
+  button {
+    font-size: 8px;
+  }
+  #laps > li {
+    font-size: 15px;
+  }
+}
